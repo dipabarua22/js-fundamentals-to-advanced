@@ -13,16 +13,6 @@ window.alert("hello");
 // console.log(cal);
 // console.log(cal + 3);
 
-//-----------error identify----------
-//try {
-   // const PI = 3.14159265389;
-  //  PI=3.14;
-
-//}
-//catch (err) {
-   // document.getElementById("demo").innerHTML = err;
-//}
-
 //-----------------------cartoperation---------------------------------
 //camelcase------cart+Quality=cartQuality
 //pascalcade-----CartQuality

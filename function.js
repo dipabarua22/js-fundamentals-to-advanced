@@ -45,4 +45,9 @@ function myFunc(msg)
 //  console.log("Global x :",x);
 
 
+//----------arrow function------
+// const functionName = (a1,a2) => {
+//     code
+// }
 
+//sum using arrow
